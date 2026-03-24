@@ -1,7 +1,7 @@
 relativeURLs = false
-canonifyURLs = false
+canonifyURLs= true
 
-baseURL = "/"
+baseURL = "https://frdelib.org/in-the-beginning-is-life/"
 languageCode = "en-us"
 title = ""
 theme = "papermod"

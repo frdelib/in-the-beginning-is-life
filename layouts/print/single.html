@@ -1,0 +1,62 @@
+{{- /* Full-book print page. Rendered to PDF in CI by headless Chrome. */ -}}
+{{- $order := slice
+  "/dedication"
+  "/book/chapter1.md"
+  "/book/chapter2/_index.md"
+  "/book/chapter2/part1.md"
+  "/book/chapter2/part2.md"
+  "/book/chapter2/part3.md"
+  "/book/chapter2/part4.md"
+  "/book/chapter2/appendix.md"
+  "/book/chapter3/index.md"
+  "/book/chapter4/index.md"
+  "/book/chapter5/index.md" -}}
+{{- $pages := slice -}}
+{{- range $order -}}
+  {{- with site.GetPage . -}}{{- $pages = $pages | append . -}}{{- else -}}{{- errorf "print: page %q not found" . -}}{{- end -}}
+{{- end -}}
+{{- $css := resources.Get "css/print/book.css" | minify -}}
+<!doctype html>
+<html lang="{{ site.LanguageCode | default "en" }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>In the Beginning Is Life</title>
+<style>{{ $css.Content | safeCSS }}</style>
+</head>
+<body>
+
+<section class="cover">
+  <img src='{{ "images/cover.png" | absURL }}' alt="">
+  <h1>In the Beginning Is Life</h1>
+  <p class="subtitle">Science, Philosophy, and the Moral Ground of Human Embryo</p>
+  <p class="author">Frdelib</p>
+  {{- with site.Params.version }}<p class="version">{{ .label }}{{ with .date }} · {{ . }}{{ end }}</p>{{ end }}
+</section>
+
+<nav class="contents">
+  <h2>Contents</h2>
+  <ol>
+  {{- range $i, $p := $pages }}{{ if ne $p.Section "dedication" }}
+    <li class='{{ if in $p.RelPermalink "/chapter2/" }}{{ if not $p.IsSection }}sub{{ end }}{{ end }}'><a href="#p{{ $i }}">{{ $p.Title }}</a></li>
+  {{- end }}{{ end }}
+  </ol>
+</nav>
+
+{{- range $i, $p := $pages }}
+  {{- $html := $p.Content -}}
+  {{- /* drop web-only "→ next chapter" navigation lines */ -}}
+  {{- $html = replaceRE `(?s)<p>\s*→\s*<strong>.*?</strong>\s*</p>` "" $html -}}
+  {{- $isSub := and (in $p.RelPermalink "/chapter2/") (not $p.IsSection) -}}
+  {{- if eq $p.Section "dedication" }}
+<section class="dedication" id="p{{ $i }}">{{ $html | safeHTML }}</section>
+  {{- else }}
+<section class='{{ if $isSub }}part{{ else }}chapter{{ end }}{{ if in $p.RelPermalink "appendix" }} appendix{{ end }}' id="p{{ $i }}">
+  {{ if $isSub }}<h2 class="part-title">{{ $p.Title }}</h2>{{ else }}<h1 class="chapter-title">{{ $p.Title }}</h1>{{ end }}
+  <div class="body">{{ $html | safeHTML }}</div>
+</section>
+  {{- end }}
+{{- end }}
+</body>
+</html>

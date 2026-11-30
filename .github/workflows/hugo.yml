@@ -56,6 +56,25 @@ jobs:
           hugo \
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - name: Build full-book PDF
+        run: |
+          # Serve the built site under its real sub-path so absolute URLs (cover image) resolve
+          BASE_PATH="$(python3 -c 'import sys,urllib.parse;print(urllib.parse.urlparse(sys.argv[1]).path.rstrip("/"))' "${{ steps.pages.outputs.base_url }}")"
+          mkdir -p "${{ runner.temp }}/srv$BASE_PATH"
+          cp -r public/. "${{ runner.temp }}/srv$BASE_PATH/"
+          (cd "${{ runner.temp }}/srv" && python3 -m http.server 8000 >/dev/null 2>&1 &)
+          sleep 2
+          mkdir -p public/files
+          google-chrome --headless --disable-gpu --no-sandbox --no-pdf-header-footer \
+            --print-to-pdf=public/files/in-the-beginning-is-life.pdf \
+            "http://localhost:8000$BASE_PATH/print/"
+          python3 - <<'PY'
+          import os, sys
+          f = "public/files/in-the-beginning-is-life.pdf"
+          size = os.path.getsize(f)
+          print("PDF size:", size)
+          sys.exit(0 if size > 500_000 else "PDF suspiciously small")
+          PY
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

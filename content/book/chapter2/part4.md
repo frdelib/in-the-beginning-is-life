@@ -142,9 +142,9 @@ The reprogramming is therefore not an emergent threshold. It is the early expres
 
 Telomeres and epigenetic clocks offer a different view of continuity. They show how the embryo resets its internal counters so that a lifespan can begin.
 
-Early embryos display high telomerase activity. By the blastocyst stage, telomeres are not simply preserved; they are often longer than those of the oocyte. The enzyme hTERT is strongly expressed during cleavage and blastocyst formation. This is the system renewing its own replicative potential.
+Telomerase activity is present from the oocyte onward; it dips during cleavage and rises sharply at the blastocyst stage. By the blastocyst stage, telomeres are not simply preserved; they are often longer than those of the oocyte. This is the system renewing its own replicative potential.
 
-Epigenetic aging clocks tell a similar story. In mice, global methylation signatures show a decline in biological age during preimplantation development, reaching a minimum around implantation before beginning the rise that continues through life. This “ground state” is achieved by the same enzymes responsible for chromatin resetting—TET proteins, DNMTs, and histone modifiers.
+Epigenetic aging clocks tell a similar story. In mice, global methylation signatures show a decline in biological age during preimplantation development, reaching a minimum shortly after implantation, around gastrulation, before beginning the rise that continues through life. This “ground state” is achieved by the same enzymes responsible for chromatin resetting—TET proteins, DNMTs, and histone modifiers.
 
 These observations clarify the status of aging markers. They are not indicators of a new identity appearing. They record how the same organism establishes and then maintains its epigenetic and telomeric state from the outset. The first turn of the clock is an internal choice made by the embryo itself, not a threshold imposed by later developmental milestones.
 
@@ -173,9 +173,9 @@ None of these transitions carries the delocalized character of emergent properti
 Monozygotic twinning is often treated as a counterexample to embryonic individuality. It functions better as a stress test. If early development were genuinely indifferent to whether it produces one organism or two, then splitting would be common, spontaneous, and weakly constrained in time. What we observe is the opposite: twinning is rare, mechanistically specific, and limited to a narrow developmental window. The question, then, is not whether twinning “proves” non-individuality, but what it reveals about the embryo’s normal mode of integration.
 
 {{< box title="Box 2.5 Statistical Profile of Monozygotic Twinning" >}}
-Monozygotic twinning lies in the far tail of human developmental outcomes. Natural rates are approximately 0.3–0.4% of pregnancies (about three to four per thousand). Interpreted as a deviation from the dominant outcome, this corresponds to a probability mass near 2.9 standard deviations (σ), or p ≈ 0.004.
+Monozygotic twinning lies in the far tail of human developmental outcomes. Natural rates are approximately 0.3–0.4% of pregnancies (about three to four per thousand). In more than 99 of every 100 conceptions, one zygote yields one individual.
 
-For comparison, biomedical research often treats p < 0.05 (about 2σ) as “significant.” By that evidentiary norm, the empirical regularity that one zygote yields one individual is not a loose generalization but a strongly supported developmental structure. Twinning is an uncommon deviation from a stable default, not a co-equal alternative trajectory.
+That regularity is not a loose generalization but a stable developmental structure. Twinning is an uncommon deviation from a stable default, not a co-equal alternative trajectory.
 {{< /box >}}
 
 ### 2.37 Mechanistic Routes to Splitting: Cohesion, Polarity, and Mechanical Stress
@@ -226,7 +226,7 @@ The immune system distinguishes what belongs from what does not. Each cell prese
 
 Pregnancy brings a clear fact into view: the embryo carries an independent genome and therefore displays HLA sequences not found in the mother. In any other context, such differences would trigger rejection. Yet pregnancy is generally stable. The explanation is not invisibility and not systemic suppression. It is a regulated interface in which both organisms participate.
 
-The first point of contact is the trophoblast, the embryonic layer that attaches to the uterus. Its immune behavior is precise. It does not express the classical HLA-A or HLA-B that would most strongly activate maternal T cells. Instead, it displays HLA-G, HLA-E, and HLA-F, molecules tuned for controlled interaction with maternal natural killer (NK) cells and macrophages. These signals recognize the embryo as distinct and legitimate. They do not silence immunity; they shape a local response.
+The first point of contact is the trophoblast, the embryonic layer that attaches to the uterus. Its immune behavior is precise. It does not express the classical HLA-A or HLA-B that would most strongly activate maternal T cells. Instead, it displays HLA-C—the one classical HLA it does express—together with HLA-G, HLA-E, and HLA-F, molecules tuned for controlled interaction with maternal natural killer (NK) cells and macrophages. These signals recognize the embryo as distinct and legitimate. They do not silence immunity; they shape a local response.
 
 Maternal physiology adapts accordingly. Regulatory T cells (Tregs) accumulate at the implantation site. Uterine stromal cells undergo decidualization, adopting a state that supports implantation while modulating inflammation. NK cells, macrophages, and dendritic cells shift toward phenotypes that remodel vasculature and maintain tolerance. Cytokines such as IL-10 and TGF-β contribute to a microenvironment that permits attachment and growth without compromising systemic defense.
 
@@ -264,7 +264,7 @@ Several well-studied examples illustrate how this calibrated dialogue operates:
 
 - **Vascular remodeling.**
 
-  Embryo-derived signals promote expansion of uterine blood flow, while maternal regulation prevents excessive dilation or hypertension. The resulting pattern supports adequate perfusion for the pregnancy as a whole.
+  Embryo-derived signals remodel the uterine arteries and promote expansion of uterine blood flow; on the reading defended here, maternal physiology sets the limits within which this occurs. The resulting pattern supports adequate perfusion for the pregnancy as a whole.
 
 These are cases of coordinated regulation. The adjustments involve signals from both sides and converge on physiological states that maximize the probability of successful gestation. They display a simple logic: two organisms with aligned but not identical interests reach equilibrium through reciprocal signaling.
 
@@ -293,7 +293,7 @@ Classical developmental biology made this dependence explicit. In Drosophila, ma
 
 That cytoplasmic environment is not uniform across oocytes, and variation in its composition alters developmental fate. Oocytes differ in “developmental competence,” often traceable to mitochondrial content and distribution, organelle organization, redox state, or transcript integrity. Maternal-effect mutations such as PADI6 or NLRP5 make this dependence stark: affected women are healthy, and the embryonic genome is intact, yet embryos arrest at the 2–4-cell stage because essential cytoplasmic components are missing. The failure lies not in the DNA but in the regulatory environment.
 
-Clinical observations confirm the same logic from the opposite direction. In ooplasmic transfer, introducing a small volume of cytoplasm from a competent donor oocyte can rescue development in otherwise arrest-prone eggs, increasing blastocyst formation and implantation rates. The nucleus does not change; the cytoplasmic conditions do. Two embryos with identical nuclear DNA can therefore follow radically different trajectories because their cytoplasms differ. The cytoplasm is not auxiliary. It is determinative in early development.
+Clinical observations confirm the same logic from the opposite direction. In ooplasmic transfer, introducing a small volume of cytoplasm from a donor oocyte improved embryo development in some patients with repeated developmental failure, and pregnancies followed. The nucleus does not change; the cytoplasmic conditions do. Two embryos with identical nuclear DNA can therefore follow radically different trajectories because their cytoplasms differ. The cytoplasm is not auxiliary. It is determinative in early development.
 
 Spatial organization is part of this architecture. In several model organisms, oocyte geometry carries positional information essential for patterning. Amphibian embryos lacking the gray crescent fail to establish a proper dorsal axis; insect embryos shift head structures when maternal mRNA localization is altered. Mammalian oocytes are more flexible, but they are not geometrically neutral. Organelle distributions, cortical organization, and cytoskeletal asymmetries influence cleavage orientation, inner–outer cell allocation, and early axis biasing. The embryo inherits and interprets both the biochemical and geometric structure of the oocyte cytoplasm.
 

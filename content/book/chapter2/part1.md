@@ -64,7 +64,7 @@ So far, we have followed the sperm as if the problem were navigation alone: how 
 
 Metabolically, the sperm is a tight engineering compromise. It leaves the male body in seminal plasma rich in fructose and citrate, and loses that support almost immediately as the ejaculate disperses. From then on it relies on its own design and on resources from the female tract. The midpiece mitochondria can provide modest oxidative power, but the main ATP supply for motility lies in the tail itself: glycolytic enzymes (GAPDH-S, ALDOA, PK-S, LDH-C₄) are anchored along the fibrous sheath of the flagellum. Instead of drawing ATP from a distant pool, the sperm manufactures fuel at the site of mechanical work.
 
-The female tract cooperates quietly. Uterine and oviductal epithelia secrete fluid containing glucose, pyruvate, and lactate. The sperm carries transporters (such as GLUT3 and monocarboxylate carriers MCT1/2) to take up these substrates and produce ATP on the order of 10⁻¹⁷ mol per second—negligible in absolute terms, but sufficient to maintain membrane potential and motor function. At the isthmus of the oviduct, many sperm bind to epithelial cells via carbohydrate-dependent interactions (involving molecules such as Annexin A2, oviductin, and sialylated glycans). They reduce motility and enter a reversible “standby mode.” When ovulation approaches—signaled by changes in progesterone, bicarbonate, and ionic composition—they detach, undergo renewed capacitation, and switch into hyperactivated swimming. Survival is not a matter of sprinting until fuel runs out; it is a timed sequence of slowing, docking, and reawakening synchronized with the female cycle.
+The female tract cooperates quietly. Uterine and oviductal epithelia secrete fluid containing glucose, pyruvate, and lactate. The sperm carries transporters (such as GLUT3 and monocarboxylate carriers MCT1/2) to take up these substrates and produce ATP on the order of 10⁻¹⁸–10⁻¹⁷ mol per second (a few million molecules each second)—negligible in absolute terms, but sufficient to maintain membrane potential and motor function. At the isthmus of the oviduct, many sperm bind to epithelial cells via carbohydrate-dependent interactions (involving molecules such as Annexin A2, oviductin, and sialylated glycans). They reduce motility and enter a reversible “standby mode.” When ovulation approaches—signaled by changes in progesterone, bicarbonate, and ionic composition—they detach, undergo renewed capacitation, and switch into hyperactivated swimming. Survival is not a matter of sprinting until fuel runs out; it is a timed sequence of slowing, docking, and reawakening synchronized with the female cycle.
 
 Immunologically, the sperm faces a different danger. From the mother’s point of view, it is a sudden influx of foreign cells. Lacking classical MHC class I and II markers, it has little to negotiate with. Yet it is not immediately destroyed. Around ovulation, estrogen and progesterone reshape the uterine immune environment: neutrophils and macrophages become less aggressive, and regulatory T cells expand, creating a brief “window of receptivity.” Components of seminal plasma—TGF-β, prostaglandins, and vesicle-associated glycoproteins—signal to local dendritic cells, nudging them toward a tolerogenic profile and teaching the maternal immune system not to overreact to paternal antigens.
 
@@ -82,7 +82,7 @@ By the time a capacitated sperm reaches the oocyte, it has already survived an i
 
 The zona pellucida is composed of a small family of glycoproteins (ZP1–ZP4). Each carries branched sugar chains whose patterns differ subtly between species. Sperm are not recognizing a generic egg; they bind to a particular combination of protein and carbohydrate unique to their own species.
 
-A capacitated sperm expresses receptors on its head that bind these sugars. In the mouse, one well-studied example is β-1,4-galactosyltransferase (GalTase), a surface enzyme repurposed as an adhesion molecule. It recognizes O-linked sugar chains on ZP3 that terminate in N-acetylglucosamine. When the patterns match, the sperm tethers to the zona.
+A capacitated sperm expresses receptors on its head that bind these sugars. In the mouse, one well-studied example is β-1,4-galactosyltransferase (GalTase), a surface enzyme repurposed as an adhesion molecule. It recognizes O-linked sugar chains on ZP3 that terminate in N-acetylglucosamine. When the patterns match, the sperm tethers to the zona. Later genetic work showed that GalTase is helpful but not essential: males lacking it remain fertile, and the decisive docking site is the N-terminal domain of ZP2—the same domain that ovastacin cleaves after fertilization.
 
 This attachment is active, not inert. Clustering of these receptors triggers a signaling cascade in the sperm head. Calcium channels open, and internal Ca²⁺ rises sharply. That calcium signal is the trigger for the acrosome reaction.
 
@@ -150,7 +150,7 @@ In mammals:
 - The zona pellucida presents a species-specific pattern of glycoproteins and sugars.  
 - Sperm express complementary receptors—GalTase, zonadhesin, proacrosin, SED1, CRISP family proteins, and others—tuned to those patterns.  
 - Acrosomal enzymes are adapted to the structure of the conspecific zona.  
-- Later, interactions such as IZUMO1–JUNO, and in humans additional partners like MAIA, refine specificity at the membrane fusion stage.
+- Later, interactions such as IZUMO1–JUNO, and in humans possibly additional partners such as the proposed (and disputed) MAIA, refine specificity at the membrane fusion stage.
 
 Under normal conditions, sperm from one species simply do not bind efficiently to the zona of a distant species, do not trigger correct downstream cascades, and do not reach the oocyte membrane in a fusion-competent state.
 
@@ -160,7 +160,7 @@ In abalone, the acrosome releases lysin, a protein that opens a pathway through 
 
 In some fish, a single small egg membrane protein, Bouncer, effectively decides which sperm may enter. Zebrafish and medaka cannot usually cross-fertilize. But if a zebrafish egg is engineered to express medaka Bouncer, medaka sperm can now fertilize it. Bouncer functions as a gatekeeper at the membrane, enforcing species preference.
 
-In humans, emerging evidence suggests that an oocyte protein referred to as MAIA forms a complex with IZUMO1 and JUNO, adding a human-specific layer to sperm–egg recognition, consistent with clinical observations that human eggs are strikingly selective.
+In humans, an oocyte protein, MAIA, has been proposed to form a complex with IZUMO1 and JUNO—though this remains disputed—possibly adding a human-specific layer to sperm–egg recognition, consistent with clinical observations that human eggs are strikingly selective.
 
 Across these systems, the principle is constant. Fertilization is not a single event but a sequence of checkpoints. Each checkpoint is implemented by concrete molecules—proteins, sugars, receptors—shaped by a species’ evolutionary history. The human sperm that finally fuses with a human oocyte has passed all these filters. It has matched the zona’s glycoprotein code, executed an acrosome reaction suited to that matrix, adhered to the oolemma with the right surface proteins, and engaged the egg’s engulfment machinery.
 
@@ -194,11 +194,11 @@ As pronuclei migrate and enlarge, epigenetic remodeling begins. Both parental ge
 
 Once pronuclear formation and epigenetic remodeling are underway, DNA replication begins. Both pronuclei must replicate their genomes in preparation for the first mitosis. In human zygotes, this S-phase typically starts 8–14 hours after insemination and extends through late fertilization. It differs from somatic S-phase: chromatin is newly assembled, replication factors are largely maternally supplied, and checkpoint controls, such as ATR/CHK1, are relatively permissive. These conditions contribute to the high baseline aneuploidy observed in human embryos. Yet despite the risks, replication must complete in both pronuclei before mitosis.
 
-As replication ends, the embryo approaches syngamy. Popular accounts often say that the pronuclei fuse. They do not. Instead, rising MPF (CDK1–Cyclin B) activity triggers near-simultaneous breakdown of both nuclear envelopes. Once disassembled, maternal and paternal chromosomes, each duplicated, share a common cytoplasm and are captured by microtubules from a single mitotic spindle. This spindle is organized by the duplicated sperm centriole pair. In humans, unlike mice, centrioles do not arise de novo; the embryo depends entirely on the sperm-derived centrioles to define spindle polarity.
+As replication ends, the embryo approaches syngamy. Popular accounts often say that the pronuclei fuse. They do not. Instead, rising MPF (CDK1–Cyclin B) activity triggers near-simultaneous breakdown of both nuclear envelopes. Once disassembled, maternal and paternal chromosomes, each duplicated, share a common cytoplasm. Rather than a single spindle, each parental genome first assembles its own bipolar spindle; the two spindles then align side by side so that both chromosome sets divide together—a delicate step in which errors are common. In humans, unlike mice, centrioles do not arise de novo; the embryo depends on the sperm-derived centrioles, which guide pronuclear migration and the clustering of parental chromosomes that makes this unification possible.
 
-Microtubules attach to kinetochores, align all 46 duplicated chromosomes at the metaphase plate, and prepare for segregation. This arrangement—a mixed maternal–paternal chromosome set aligned on one spindle—is the true physical unification of the genomes. Only now are the two parental lines functionally combined into a single diploid structure capable of orderly segregation.
+Microtubules attach to kinetochores, align all 46 duplicated chromosomes at the metaphase plate, and prepare for segregation. This arrangement—a mixed maternal–paternal chromosome set aligned side by side on the joined spindles—is the true physical unification of the genomes. Only now are the two parental lines functionally combined into a single diploid structure capable of orderly segregation.
 
-The first mitotic division follows. Ideally, the spindle sits centrally and is correctly oriented so that cytokinesis yields two similar daughter cells. The cleavage furrow, driven by actin and myosin filaments, constricts to form two blastomeres. Each reconstructs its own nuclear envelope around a full diploid genome. Only at this point does the embryo contain two nuclei that represent a new diploid organismal genome—not at fertilization alone, not at pronuclear formation, but after the first mitosis has succeeded.
+The first mitotic division follows. Ideally, the joined spindle apparatus sits centrally and is correctly oriented so that cytokinesis yields two similar daughter cells. The cleavage furrow, driven by actin and myosin filaments, constricts to form two blastomeres. Each reconstructs its own nuclear envelope around a full diploid genome. Only at this point does the embryo contain two nuclei that represent a new diploid organismal genome—not at fertilization alone, not at pronuclear formation, but after the first mitosis has succeeded.
 
 These early events—calcium oscillations, cortical reaction, pronuclear formation, epigenetic reprogramming, DNA replication, syngamy, and the first cleavage—compose the molecular foundation of human development. Gametes were specialized to deliver genetic material; the zygote is a totipotent system oriented toward constructing an organism. By the 2-cell stage, the embryo has already completed the core transitions that make further development possible: securing diploidy, establishing genome integrity, rebuilding chromatin, resetting epigenetic memory, and executing the first division. Cleavage, compaction, blastocyst formation, and implantation will elaborate what these first hours have made possible.
 
@@ -258,7 +258,7 @@ Somatic cells divide only after doubling their mass. The embryo does the opposit
 
 ### 2.5.2. The Tempo and Geometry of Early Human Cleavage
 
-In humans, the first cleavage finishes roughly 24–30 hours after fertilization. The pace that follows is slow by the standards of many animals. Each new division may take 12–24 hours. The embryo often reaches the 4-cell stage around 48 hours, and the 8–16-cell stage by 72 hours.
+In humans, the first cleavage finishes roughly 24–30 hours after fertilization. The pace that follows is slow by the standards of many animals. Each new division may take 12–24 hours. The embryo typically reaches the 4-cell stage around 44 hours and the 8-cell stage by about 68–72 hours.
 
 The geometry reflects the internal machinery. The first mitotic plane is typically meridional—cutting the zygote from pole to pole. At the second division, one blastomere again divides meridionally while the other divides equatorially. The result is a small, irregular cluster of cells arranged at oblique angles rather than a tidy, symmetric lattice. This rotational cleavage pattern is characteristic of eutherian mammals.
 
@@ -296,7 +296,7 @@ The next major event, compaction, transforms the loose cluster into a cohesive s
 
 ### 2.6 Compaction, Morula, Blastocyst: The First Architecture of a Human
 
-By the third day after fertilization, the human embryo—still within the zona pellucida—has reached the 8–16-cell stage. Until now, the blastomeres have been distinct, each cell a small sphere pressing gently against the others. Then a decisive transition occurs.
+By the third day after fertilization, the human embryo—still within the zona pellucida—has reached about the 8-cell stage. Until now, the blastomeres have been distinct, each cell a small sphere pressing gently against the others. Then a decisive transition occurs.
 
 ### 2.6.1 Compaction: The First Reorganization
 
@@ -335,7 +335,7 @@ As the blastocoel inflates, it pushes the ICM to one side. The morula becomes a 
 - an outer epithelium (TE),  
 - a compact cluster of inner cells (ICM).
 
-By Day 5, a typical human blastocyst holds roughly 64–100 cells. The ICM may contain 10–20; the TE forms the remainder.
+By Day 5, a newly expanded human blastocyst holds roughly 60 cells, rising to 80–125 over Days 6–7. The ICM contains about 20 cells at Day 5 and about 40 by Day 6; the TE forms the remainder.
 
 Cavitation reinforces the first lineage split. TE cells maintain their polarity and TE-associated gene expression. ICM cells, now clustered at one pole, maintain pluripotency. The physical separation stabilizes the molecular identities established through compaction.
 

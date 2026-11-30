@@ -95,10 +95,10 @@ Several features of the zygote can be described in this framework:
 At sperm–oocyte fusion, cortical-granule exocytosis and zona hardening convert a permissive surface into a closed envelope. Ion fluxes, resting potential, and membrane composition reorganize into kinetics not found in either gamete alone. A distinct thermodynamic system with its own boundary conditions appears.
 
 **Feedback and Control.**  
-Sperm-delivered PLCζ triggers periodic Ca²⁺ oscillations that entrain CDK and APC/C activity. Altering oscillation frequency perturbs mitotic timing; restoring it rescues normal progression. The zygote therefore exhibits endogenous feedback control, not simple one-way execution of pre-loaded maternal stockpiles.
+Sperm-delivered PLCζ triggers periodic Ca²⁺ oscillations that entrain CDK and APC/C activity. The number and pattern of oscillations determine which activation events begin and complete; too few leave the egg arrested, and an altered pattern impairs later development even when early cleavage looks normal. Where sperm cannot trigger oscillations at all, restoring them by supplying PLCζ rescues activation. The zygote therefore exhibits endogenous feedback control, not simple one-way execution of pre-loaded maternal stockpiles.
 
 **Causal Integration.**  
-Signaling modules that were relatively separate in the oocyte—CaMKII, MAPK, CDK, metabolic flux regulators—become mutually constraining in the zygote. Interventions at one node now propagate across the network; measured “effective information” rises. Functionally, parts now behave as a single integrated control system.
+Signaling modules that were relatively separate in the oocyte—CaMKII, MAPK, CDK, metabolic flux regulators—become mutually constraining in the zygote. Interventions at one node now propagate across the network—the signature of rising integration that measures such as “effective information” are designed to capture. Functionally, parts now behave as a single integrated control system.
 
 **Robustness.**  
 The developmental trajectory—pronuclear migration, first cleavage, axis specification—acts as a robust attractor. Modest perturbations are corrected; the system returns to a characteristic path whenever possible.

@@ -83,6 +83,9 @@ Greek *gaster*, “belly.”
 **Genome (paternal/maternal pronuclei)**  
 Genetic material contributed by gametes.
 
+**HLA-C**  
+The one classical (polymorphic) HLA expressed by extravillous trophoblast; recognized by receptors on maternal uterine NK cells.
+
 **HLA-G / HLA-E / HLA-F**  
 Non-classical HLAs promoting maternal–fetal immune tolerance.
 

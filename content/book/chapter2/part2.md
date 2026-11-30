@@ -21,7 +21,7 @@ That both the sperm and the egg are alive, and that fertilization merely continu
 
 ### 2.9 How Biologists Recognize Life
 
-Across disciplines, biologists return to a small set of features when distinguishing the living from the non-living. Terminology shifts, but the structure of the checklist is stable. Living systems:
+Across disciplines, biologists return to a small set of features when distinguishing the living from the non-living. Terminology shifts and the exact lists vary, but the structure of the checklist is stable. Adapted from standard textbook accounts of the properties of life, living systems:
 
 - are organized and integrated – their parts function together as one whole;
 - show autonomy and internal regulation – they maintain their own state within limits;
@@ -55,7 +55,7 @@ Early mammalian embryos display regulative behavior. When a very early embryo is
 
 **Evidence.** After fertilization, control of development shifts from maternal transcripts stored in the oocyte to transcripts produced from the embryo’s own genome. The maternal-to-zygotic transition is not a passive exhaustion of supplies. Complexes such as BTG4–CCR4–NOT specifically target maternal RNAs for degradation, clearing space for embryonic programs to take over. The embryo selects which instructions remain active.
 
-Cleavage divisions occur with a species-specific rhythm. Embryos cultured outside the body keep time that is recognizably human, rather than simply mirroring fluctuations in the external environment. When blastomeres fall out of synchrony, they often resynchronize. In some mammals, development can pause (embryonic diapause) in response to external adversity and resume when conditions improve. The embryo reads signals but decides, from within, whether to advance or wait.
+Cleavage divisions occur with a species-specific rhythm. Embryos cultured outside the body keep time that is recognizably human, rather than simply mirroring fluctuations in the external environment. Embryos whose blastomeres divide in close synchrony have the best developmental prospects. In some mammals, development can pause (embryonic diapause) in response to external adversity and resume when conditions improve. The embryo reads signals but decides, from within, whether to advance or wait.
 
 **Conclusion.** The embryo is environmentally dependent but not environmentally controlled. Its developmental sequence is internally regulated in a way that satisfies the ordinary biological sense of autonomy.
 
@@ -83,7 +83,7 @@ Perturbations are often corrected. Embryos can recover from the loss of early bl
 
 **Criterion.** Living systems detect changes in their environment and alter internal processes to preserve their integrity.
 
-**Evidence.** Even at very early stages, the conceptus responds to stress. Heat or oxidative injury induces heat-shock proteins and antioxidant defenses. Blastomeres with irreparable damage can undergo apoptosis, protecting the embryo as a whole. Variations in oxygen tension, nutrients, or pH can alter cleavage timing and cell-cycle parameters, yet many embryos still reach the blastocyst stage within a broad normal window.
+**Evidence.** Even at very early stages, the conceptus responds to stress: heat or oxidative injury induces heat-shock proteins and antioxidant defenses. From compaction onward, damaged cells can be removed by apoptosis, which appears to protect the embryo as a whole. Variations in oxygen tension, nutrients, or pH can alter cleavage timing and cell-cycle parameters, yet many embryos still reach the blastocyst stage within a broad normal window.
 
 **Conclusion.** The embryo is not indifferent to its circumstances. It senses perturbations, modifies its behavior, and attempts to preserve its developmental trajectory, satisfying the criterion of responsiveness and adaptation.
 
@@ -122,7 +122,7 @@ This is higher-level order arising when components are arranged in a specific wa
 
 One way to test whether a system is truly integrated is to disturb it and see what happens next.
 
-Early embryos show remarkable resilience. Destroy one blastomere of a two-cell embryo, and the remaining cell may reorganize and produce a complete individual. Split a four-cell embryo; each quarter can form a normal blastocyst. The system does not simply fail; it re-establishes coherence.
+Early embryos show remarkable resilience. Destroy one blastomere of a two-cell embryo, and the remaining cell may reorganize and produce a complete individual. Split a four-cell embryo; each quarter can still form a blastocyst with both inner cell mass and trophectoderm. The system does not simply fail; it re-establishes coherence.
 
 As development proceeds and cells specialize, this flexibility narrows. A differentiated organ cannot replace any other. But at the beginning, the coordination is deep enough that each part still carries the capacity, in context, to reconstruct the whole.
 
@@ -154,7 +154,7 @@ By the same standards used for all other living organisms, the human zygote qual
 
 ### 2.15 Developmental Continuity and Organismal Architecture
 
-From fertilization onward, human development proceeds as a continuous, internally coordinated process. Within approximately twenty-four hours, the zygote completes its first mitotic division. Subsequent cleavages yield four cells, then eight, then sixteen, followed by compaction, blastocyst formation, implantation, and gastrulation. These stages differ in form and complexity, but they do not represent different entities in succession. They are successive phases within a single developmental sequence.
+From fertilization onward, human development proceeds as a continuous, internally coordinated process. Within about a day (roughly 24–30 hours), the zygote completes its first mitotic division. Subsequent cleavages yield four cells, then eight, then sixteen, followed by compaction, blastocyst formation, implantation, and gastrulation. These stages differ in form and complexity, but they do not represent different entities in succession. They are successive phases within a single developmental sequence.
 
 At no point does an inert structure become alive. From the outset, development proceeds as an organized process whose stages unfold in a fixed temporal order. Terms such as zygote, morula, blastocyst, and gastrulating embryo are descriptive labels for developmental phases. They track changes in structure and function, not the appearance of new biological units.
 

@@ -34,7 +34,7 @@ buildDrafts = true
     url = ""
     weight = 1
 [params.version]
-  label = "Version v0.3.1"
-  date = "2025-12-26"
+  label = "Version v0.3.2"
+  date = "2026-11-30"
 
   

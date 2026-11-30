@@ -31,7 +31,7 @@ buildDrafts = true
   [[menu.main]]
     identifier = "home"
     name = "Home"
-    url = "/"
+    url = ""
     weight = 1
 [params.version]
   label = "Version v0.3.1"
